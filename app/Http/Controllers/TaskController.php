@@ -15,13 +15,17 @@ class TaskController extends Controller
         $status = $request->query('status');
 
         $tasks = Task::when($status, fn ($query, $value) => $query->where('status', $value))
+<<<<<<< HEAD
             ->orderByRaw("CASE WHEN priority = 'high' THEN 1 WHEN priority = 'medium' THEN 2 WHEN priority = 'low' THEN 3 END")
+=======
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
             ->orderByDesc('created_at')
             ->get();
 
         return view('tasks.index', compact('tasks', 'status'));
     }
 
+<<<<<<< HEAD
     public function table(Request $request)
     {
         $status = $request->query('status');
@@ -45,6 +49,8 @@ class TaskController extends Controller
         return view('tasks.table', compact('tasks', 'status', 'sort', 'direction'));
     }
 
+=======
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
     /**
      * Store a newly created resource in storage.
      */
@@ -53,8 +59,11 @@ class TaskController extends Controller
         $validated = $request->validate([
             'title' => 'required|string|max:255',
             'description' => 'nullable|string',
+<<<<<<< HEAD
             'priority' => 'required|in:low,medium,high',
             'due_date' => 'nullable|date',
+=======
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
         ]);
 
         Task::create($validated + ['status' => 'pending']);
@@ -71,8 +80,11 @@ class TaskController extends Controller
             'title' => 'required|string|max:255',
             'description' => 'nullable|string',
             'status' => 'required|in:pending,completed',
+<<<<<<< HEAD
             'priority' => 'sometimes|in:low,medium,high',
             'due_date' => 'nullable|date',
+=======
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
         ]);
 
         $task->update($validated);

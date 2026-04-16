@@ -14,13 +14,22 @@
         <!-- Scripts -->
         @vite(['resources/css/app.css', 'resources/js/app.js'])
     </head>
+<<<<<<< HEAD
     <body class="font-sans antialiased bg-gray-100 dark:bg-gray-900 text-gray-900 dark:text-gray-100">
         <div class="min-h-screen bg-gray-100 dark:bg-gray-900">
+=======
+    <body class="font-sans antialiased">
+        <div class="min-h-screen bg-gray-100">
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
             @include('layouts.navigation')
 
             <!-- Page Heading -->
             @isset($header)
+<<<<<<< HEAD
                 <header class="bg-white dark:bg-gray-800 shadow">
+=======
+                <header class="bg-white shadow">
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
                     <div class="max-w-7xl mx-auto py-6 px-4 sm:px-6 lg:px-8">
                         {{ $header }}
                     </div>
@@ -33,11 +42,16 @@
             </main>
         </div>
 
+<<<<<<< HEAD
         <footer class="bg-white dark:bg-gray-800 shadow mt-8">
+=======
+        <footer class="bg-white shadow mt-8">
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
             <div class="max-w-7xl mx-auto py-4 px-4 sm:px-6 lg:px-8 text-center">
                 Created by Faisal Wahiduzzaman
             </div>
         </footer>
+<<<<<<< HEAD
 
         <script>
             const theme = localStorage.getItem('theme');
@@ -67,5 +81,7 @@
                 }
             });
         </script>
+=======
+>>>>>>> 37714b0b7720ec1f4f8b6f101277334dd8f02d08
     </body>
 </html>
